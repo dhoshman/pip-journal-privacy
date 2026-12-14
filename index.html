@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip Journal — Privacy Policy</title>
+<style>
+  body { max-width: 42rem; margin: 2.5rem auto; padding: 0 1.25rem; font: 17px/1.6 Georgia, "Times New Roman", serif; color: #2b2622; background: #fbf8f2; }
+  h1 { font-size: 2rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid #e2d9c8; padding-bottom: .25rem; }
+  .updated { color: #6f655a; font-style: italic; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid #e2d9c8; vertical-align: top; }
+  a { color: #7a5a1e; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1c1a18; color: #e8e2d8; }
+    h2, th, td { border-color: #3a352f; }
+    .updated { color: #a89e90; }
+    a { color: #d8b36a; }
+  }
+</style>
+</head>
+<body>
+<h1>Pip Journal — Privacy Policy</h1>
+<p class="updated">Last updated: December 14, 2026</p>
+
+<p>Pip Journal is a private journal. Your writing belongs to you. We don't show ads, sell data, or use analytics or tracking.</p>
+
+<h2>What stays on your phone</h2>
+<ul>
+  <li><strong>Your entries, Editor's Letters, photos and voice memos</strong> are stored in the app's private storage on your device.</li>
+  <li><strong>Photos and voice memos are never uploaded</strong>. They're only included in your phone's own system backup and in backup files you choose to export.</li>
+  <li><strong>Your Claude API key</strong> (if you add one) is encrypted with your phone's hardware keystore and excluded from backups.</li>
+</ul>
+
+<h2>Optional: Google sign-in and cloud saving</h2>
+<p>If you sign in with Google, your entries and Editor's Letters are saved to Google Firebase (Cloud Firestore) under your account, so they can sync to your other devices.</p>
+<ul>
+  <li>Only your signed-in account can read them, under the app's security rules.</li>
+  <li>Your Google name and email are used to greet you and identify your account.</li>
+  <li><strong>End-to-end encryption (optional):</strong> with a journal passphrase turned on, the title, writing, mood and tags of each entry, and your letters, are encrypted on your phone before upload. They're readable only with your passphrase, and only dates and sync timestamps stay readable to the server. We never receive your passphrase.</li>
+</ul>
+
+<h2>Optional: Pip's words, written by Claude</h2>
+<p>If you add your own Anthropic API key, some features send text to Anthropic's Claude API:</p>
+<ul>
+  <li><strong>Pip's encouragement and prompts</strong> send the current page.</li>
+  <li><strong>Editor's Letters</strong> send that month's entries.</li>
+  <li><strong>Voice tidy-ups</strong> send your spoken words.</li>
+  <li><strong>Mood patterns</strong> send that month's entries and moods.</li>
+</ul>
+<p>These requests use your key and are covered by Anthropic's terms and privacy policy. Without a key, nothing is sent.</p>
+
+<h2>Other services</h2>
+<ul>
+  <li><strong>Weather:</strong> your approximate (coarse) location is sent to Open-Meteo to fetch the forecast. If you don't allow location, a default city is used.</li>
+  <li><strong>Speak (dictation):</strong> uses your phone's built-in speech recognition service, which may process audio according to that service's own policy (for example, Google's). Voice memos are recorded and kept on your phone only.</li>
+  <li><strong>Reminders:</strong> daily reminders are scheduled on your phone; nothing is sent anywhere.</li>
+  <li><strong>Crash reports and problem reports:</strong> if the app crashes, or you send a report from Settings › Help, Firebase Crashlytics (Google) receives:
+    <ul>
+      <li>technical details: the error, phone model, Android version and app version;</li>
+      <li>an anonymous account ID if you're signed in;</li>
+      <li>the text you typed in the report.</li>
+    </ul>
+    <p>Your journal entries are never included.</p>
+  </li>
+</ul>
+
+<h2>Permissions</h2>
+<table>
+  <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Internet</td><td>Weather, cloud saving (if signed in), Claude features (if you add a key)</td></tr>
+    <tr><td>Approximate location</td><td>Local weather</td></tr>
+    <tr><td>Microphone</td><td>Speak and voice memos, only while you're using them</td></tr>
+    <tr><td>Notifications</td><td>The daily reminder, if you turn it on</td></tr>
+    <tr><td>Run at startup</td><td>Re-arms your reminder after the phone restarts</td></tr>
+  </tbody>
+</table>
+
+<h2>Your choices and controls</h2>
+<ul>
+  <li><strong>Export</strong> your journal at any time as a PDF, as text (Markdown) or as a full backup (Settings › Export &amp; backup).</li>
+  <li><strong>Delete an entry</strong> at any time. It disappears from your journal right away; its contents are permanently erased when you delete your account.</li>
+  <li><strong>Delete your account</strong> in Settings › Your data. It erases everything stored in the cloud and removes the account, and you can choose to erase this phone's copy too.</li>
+  <li><strong>Sign out</strong> to stop syncing. Your journal stays on your phone.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Pip Journal is not directed at children under 13.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: <strong><a href="mailto:pipjournalsupport@gmail.com">pipjournalsupport@gmail.com</a></strong></p>
+</body>
+</html>
